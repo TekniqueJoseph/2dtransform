@@ -4,6 +4,13 @@
 }
 body{
     background-color: black;
-    margin: 0 auto;
+    /* margin: 0 auto; */
+}
+
+img{
+    transition: 2000ms;
+}
+img:hover{
+    transform:translatex(400px) translateY(250px) rotate(360deg) scale(1.5);
 }
 
